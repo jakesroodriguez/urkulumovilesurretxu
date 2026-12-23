@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -115,3 +115,52 @@
     color: transparent;
   }
 }
+
+/* JRG Estudio Premium Card Styles */
+.footer-3d-card {
+    transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.footer-3d-card:hover {
+    box-shadow: 0 45px 95px rgba(0, 0, 0, 0.55);
+}
+
+.jrg-super-btn::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 200%; height: 100%;
+    background: linear-gradient(to right, transparent, rgba(255,255,255,0.25), transparent);
+    transform: translateX(-100%) skewX(-20deg);
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.jrg-super-btn:hover::before {
+    transform: translateX(100%) skewX(-20deg);
+}
+
+/* Custom sheen animation handler since tailwind config is static */
+@keyframes sheen {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.group\/btn:hover .group-hover\/btn\:animate-sheen {
+  animation: sheen 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Mobile: desactivar efecto 3D pesado */
+@media (max-width: 767px) {
+    .footer-3d-card:hover { 
+        transform: none !important; 
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3) !important; 
+    }
+}
+
