@@ -89,9 +89,9 @@ const WhatsAppFab = () => {
             return `Bihar ${tomorrowName} atsedenagatik itxita egongo gara. Astelehenean irekiko dugu berriz 9:30ean.`;
           }
           if (tomorrowDay === 6) {
-            return `Bihar larunbata 10:00etatik 14:00etara eta arratsaldez 16:00etatik 20:00etara egongo gara zabalik. Zure zain gaude!`;
+            return `Bihar larunbata 10:00etatik 14:00etara eta arratsaldez 16:00etatik 19:30etara egongo gara zabalik. Zure zain gaude!`;
           }
-          return `Bihar ${tomorrowName} ohiko ordutegian irekiko dugu: 9:30etatik 13:30etara eta 16:30etatik 20:30etara.`;
+          return `Bihar ${tomorrowName} ohiko ordutegian irekiko dugu: 9:30etatik 13:30etara eta 16:00etatik 20:00etara.`;
         }
         
         const todayName = getTodayDayName(todayDay, "eu");
@@ -99,9 +99,9 @@ const WhatsAppFab = () => {
           return `Gaur ${todayName} denda itxita dago atsedenagatik. Bihar astelehena 9:30ean irekiko dugu.`;
         }
         if (todayDay === 6) {
-          return `Gaur larunbata 10:00etatik 14:00etara eta 16:00etatik 20:00etara gaude zabalik. Zatoz nahi duzunean!`;
+          return `Gaur larunbata 10:00etatik 14:00etara eta 16:00etatik 19:30etara gaude zabalik. Zatoz nahi duzunean!`;
         }
-        return `Gaur ${todayName} 9:30etik 13:30era eta 16:30etik 20:30era irekitzen dugu. Gaur etortzeko asmoa duzu?`;
+        return `Gaur ${todayName} 9:30etik 13:30era eta 16:00etik 20:00era irekitzen dugu. Gaur etortzeko asmoa duzu?`;
       }
       if (text.includes("pantaila") || text.includes("bateria") || text.includes("konpondu") || text.includes("konponketa") || text.includes("arreglar") || text.includes("cambiar")) {
         // Model extraction regex
@@ -153,9 +153,9 @@ const WhatsAppFab = () => {
           return `Mañana ${tomorrowName} cerramos por descanso semanal. Volveremos a abrir el lunes a las 9:30.`;
         }
         if (tomorrowDay === 6) {
-          return `Mañana sábado abrimos de 10:00 a 14:00 y por la tarde de 16:00 a 20:00. ¡Te esperamos!`;
+          return `Mañana sábado abrimos de 10:00 a 14:00 y por la tarde de 16:00 a 19:30. ¡Te esperamos!`;
         }
-        return `Mañana ${tomorrowName} abrimos en nuestro horario habitual: de 9:30 a 13:30 y de 16:30 a 20:30.`;
+        return `Mañana ${tomorrowName} abrimos en nuestro horario habitual: de 9:30 a 13:30 y de 16:00 a 20:00.`;
       }
 
       if (text.includes("hoy") || text.includes("abrís") || text.includes("abris") || text.includes("abren") || text.includes("hora")) {
@@ -164,9 +164,9 @@ const WhatsAppFab = () => {
           return `Hoy ${todayName} la tienda está cerrada por descanso. Mañana lunes abriremos a las 9:30.`;
         }
         if (todayDay === 6) {
-          return `Hoy sábado estamos abiertos de 10:00 a 14:00 y de 16:00 a 20:00. ¡Pásate cuando quieras!`;
+          return `Hoy sábado estamos abiertos de 10:00 a 14:00 y de 16:00 a 19:30. ¡Pásate cuando quieras!`;
         }
-        return `Hoy ${todayName} abrimos de 9:30 a 13:30 por la mañana y de 16:30 a 20:30 por la tarde. ¿Tienes pensado venir hoy?`;
+        return `Hoy ${todayName} abrimos de 9:30 a 13:30 por la mañana y de 16:00 a 20:00 por la tarde. ¿Tienes pensado venir hoy?`;
       }
     }
 

@@ -4,8 +4,8 @@ import { MapPin, Clock, Phone } from "lucide-react";
 import { useLanguage, TranslationKey } from "@/context/LanguageContext";
 
 const hours: { dayKey: TranslationKey; timeKey?: TranslationKey; time?: string }[] = [
-  { dayKey: "day_weekday", time: "9:30 - 13:30 / 16:30 - 20:30" },
-  { dayKey: "day_saturday", time: "10:00 - 14:00 / 16:00 - 20:00" },
+  { dayKey: "day_weekday", time: "9:30 - 13:30 / 16:00 - 20:00" },
+  { dayKey: "day_saturday", time: "10:00 - 14:00 / 16:00 - 19:30" },
   { dayKey: "day_sunday", timeKey: "time_closed" },
 ];
 
@@ -16,8 +16,8 @@ const isOpenNow = () => {
   const m = now.getMinutes();
   const t = h * 60 + m;
   if (day === 0) return false;
-  if (day === 6) return (t >= 600 && t <= 840) || (t >= 960 && t <= 1200);
-  return (t >= 570 && t <= 810) || (t >= 990 && t <= 1230);
+  if (day === 6) return (t >= 600 && t <= 840) || (t >= 960 && t <= 1170);
+  return (t >= 570 && t <= 810) || (t >= 960 && t <= 1200);
 };
 
 const InfoRow = ({ icon: Icon, label, children }: { icon: typeof MapPin; label: string; children: React.ReactNode }) => (
